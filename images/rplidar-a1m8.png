@@ -1,0 +1,761 @@
+<!-- prettier-ignore -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<!-- Google Tag Manager -->
+<script>
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-WRPQCQL2');</script>
+<!-- End Google Tag Manager -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
+    <link rel="shortcut icon" href="https://image.slamtec.com/images/favicon-slamware.ico" type="image/vnd.microsoft.icon" />
+    <link rel="icon" href="https://image.slamtec.com/images/favicon-slamware.ico" type="image/vnd.microsoft.icon" />
+    <link rel="canonical" href="https://www.slamtec.com/en"/>
+    <meta name="description" content="SLAMTEC is a global leader in high-performance robot positioning and navigation, offering lidar, autonomous navigation systems, and commercial robot platforms.">
+    <meta name="author" content="Tony Huang">
+    <meta name="keywords" content="SLAM,SLAM navigation,SLAM Localization and Navigation,SLAM Technology,Indoor Localization and Navigation,Localization and Navigation,LIDAR,Laser Ranger,LIDAR Brand,LIDAR Company,Service Robot,Robot Base,Service Robot Base,Slamtec">
+    <meta name="format-detection" content="telephone=no">
+    <title>SLAMTEC - Robot Localization &amp; Navigation Solutions</title>
+    
+    
+        <link rel="stylesheet" href="/lib/bootstrap/dist/css/bootstrap.min.css" asp-file-version="true" />
+        <link href="/lib/bootstrap-table/dist/bootstrap-table.min.css" rel="stylesheet" />
+        <link rel="stylesheet" type="text/css" href="/style/css/main.css?time=1772694346757">
+        <script type="text/javascript" src="/lib/jquery/dist/jquery.min.js"></script>
+    
+
+    
+<script id="lidar-category-schema" type="application/ld&#x2B;json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "SLAMTEC",
+    "url": "https://www.slamtec.com",
+    "logo": "https://www.slamtec.com/images/header-logo.png",
+    "description": "SLAMTEC is a global leader in high-performance robot positioning and navigation, offering lidar, autonomous navigation systems, and commercial robot platforms.",
+    "sameAs": [
+      "https://www.linkedin.com/company/slamtec/",
+      "https://www.youtube.com/@slamtec8759"
+    ]
+  }
+</script>
+
+   
+    
+</head>
+<body>
+    
+<div class="header">
+    <!-- carousel -->
+    <div id="carousel-example-generic" class="carousel slide" data-ride="carousel">
+        <!-- Indicators -->
+        <ol class="carousel-indicators">
+                <li data-target="#carousel-example-generic" data-slide-to="0" class="active"></li>
+                <li data-target="#carousel-example-generic" data-slide-to="1" class=""></li>
+                <li data-target="#carousel-example-generic" data-slide-to="2" class=""></li>
+                <li data-target="#carousel-example-generic" data-slide-to="3" class=""></li>
+                <li data-target="#carousel-example-generic" data-slide-to="4" class=""></li>
+                <li data-target="#carousel-example-generic" data-slide-to="5" class=""></li>
+                <li data-target="#carousel-example-generic" data-slide-to="6" class=""></li>
+                <li data-target="#carousel-example-generic" data-slide-to="7" class=""></li>
+                <li data-target="#carousel-example-generic" data-slide-to="8" class=""></li>
+                <li data-target="#carousel-example-generic" data-slide-to="9" class=""></li>
+                <li data-target="#carousel-example-generic" data-slide-to="10" class=""></li>
+                <li data-target="#carousel-example-generic" data-slide-to="11" class=""></li>
+                <li data-target="#carousel-example-generic" data-slide-to="12" class=""></li>
+        </ol>
+        <!-- Wrapper for slides -->
+        <!-- Controls -->
+        <div class="carousel-inner" role="listbox">
+                <div class="item active">
+                    <a href="https://www.slamtec.com/en/aurora-s-lite">
+                        <img key="home-splash-Aurora-S-Lite" lang="en" scheme="pc" class="pc-index-banner" alt="Aurora S Lite" width="2560" height="903" class="pc-index-banner" alt="Aurora S Lite" width="2560" height="903" src="https://bucket-download.slamtec.com/4b04833a9fa02392be2a82b3e53a197e0e73ac3e/2560-EN.webp" />
+                        <img key="home-splash-Aurora-S-Lite" lang="en" scheme="pc" class="ipad-index-banner" alt="Aurora S Lite" width="2560" height="903" class="ipad-index-banner" alt="Aurora S Lite" width="2560" height="903" src="https://bucket-download.slamtec.com/4b04833a9fa02392be2a82b3e53a197e0e73ac3e/2560-EN.webp" />
+                        <img key="home-splash-Aurora-S-Lite" lang="en" scheme="phone" class="phone-index-banner" alt="Aurora S Lite" width="1080" height="670" class="phone-index-banner" alt="Aurora S Lite" width="1080" height="670" src="https://bucket-download.slamtec.com/14a589eb5acc91201e76944f1c32af7c9922da6c/1080-EN.webp" />
+                    </a>
+                </div>
+                <div class="item ">
+                    <a href="https://www.slamtec.com/en/poseidon">
+                        <img key="home-splash-poseidon" lang="en" scheme="pc" class="pc-index-banner" alt="Poseidon" width="2560" height="903" class="pc-index-banner" alt="Poseidon" width="2560" height="903" src="https://bucket-download.slamtec.com/e0c7c5068e605fe794a76e88565bf2f7b41c0b83/poseidon-banner-pc-en.webp" />
+                        <img key="home-splash-poseidon" lang="en" scheme="pc" class="ipad-index-banner" alt="Poseidon" width="2560" height="903" class="ipad-index-banner" alt="Poseidon" width="2560" height="903" src="https://bucket-download.slamtec.com/e0c7c5068e605fe794a76e88565bf2f7b41c0b83/poseidon-banner-pc-en.webp" />
+                        <img key="home-splash-poseidon" lang="en" scheme="phone" class="phone-index-banner" alt="Poseidon" width="1080" height="670" class="phone-index-banner" alt="Poseidon" width="1080" height="670" src="https://bucket-download.slamtec.com/1440314f47acc62cb143be3d443960e19852d7c3/poseidon-banner-mobile-en.webp" />
+                    </a>
+                </div>
+                <div class="item ">
+                    <a href="https://www.slamtec.com/en/aurora-s">
+                        <img key="home-splash-Aurora-S" lang="en" scheme="pc" class="pc-index-banner" alt="Aurora S" width="2560" height="903" class="pc-index-banner" alt="Aurora S" width="2560" height="903" src="https://bucket-download.slamtec.com/35a507cf6a409bfc010ab72ec2c52e4f74f6dcd0/AuroraS-homepage-PC-en.webp" />
+                        <img key="home-splash-Aurora-S" lang="en" scheme="pc" class="ipad-index-banner" alt="Aurora S" width="2560" height="903" class="ipad-index-banner" alt="Aurora S" width="2560" height="903" src="https://bucket-download.slamtec.com/35a507cf6a409bfc010ab72ec2c52e4f74f6dcd0/AuroraS-homepage-PC-en.webp" />
+                        <img key="home-splash-Aurora-S" lang="en" scheme="phone" class="phone-index-banner" alt="Aurora S" width="1080" height="670" class="phone-index-banner" alt="Aurora S" width="1080" height="670" src="https://bucket-download.slamtec.com/8b39a39e2e7f647100207893407a87f0f34ea69b/AuroraS-homepage-mobile-en.webp" />
+                    </a>
+                </div>
+                <div class="item ">
+                    <a href="https://www.slamtec.com/en/48v-hermes">
+                        <img key="home-splash-48v-hermes" lang="en" scheme="pc" class="pc-index-banner" alt="48V Hermes" width="2560" height="903" class="pc-index-banner" alt="48V Hermes" width="2560" height="903" src="https://bucket-download.slamtec.com/72f67373506b3606e51ebd528f8eef4b745f9837/48v-hermes-en-pc_webp.webp" />
+                        <img key="home-splash-48v-hermes" lang="en" scheme="pc" class="ipad-index-banner" alt="48V Hermes" width="2560" height="903" class="ipad-index-banner" alt="48V Hermes" width="2560" height="903" src="https://bucket-download.slamtec.com/72f67373506b3606e51ebd528f8eef4b745f9837/48v-hermes-en-pc_webp.webp" />
+                        <img key="home-splash-48v-hermes" lang="en" scheme="phone" class="phone-index-banner" alt="48V Hermes" width="1080" height="670" class="phone-index-banner" alt="48V Hermes" width="1080" height="670" src="https://bucket-download.slamtec.com/77f22093b68bb5d405bf603fec1f3ce0171c0356/mobile-48v Hermes-EN_webp.webp" />
+                    </a>
+                </div>
+                <div class="item ">
+                    <a href="/en">
+                        <img key="U1-banner" lang="en" scheme="pc" class="pc-index-banner" alt="Rplidar U1" width="2560" height="903" class="pc-index-banner" alt="Rplidar U1" width="2560" height="903" src="https://bucket-download.slamtec.com/a9a78cca9299847e26019e633ee60b04976c5f89/U1-PC-ENG_webp.webp" />
+                        <img key="U1-banner" lang="en" scheme="pc" class="ipad-index-banner" alt="Rplidar U1" width="2560" height="903" class="ipad-index-banner" alt="Rplidar U1" width="2560" height="903" src="https://bucket-download.slamtec.com/a9a78cca9299847e26019e633ee60b04976c5f89/U1-PC-ENG_webp.webp" />
+                        <img key="U1-banner" lang="en" scheme="phone" class="phone-index-banner" alt="Rplidar U1" width="1080" height="670" class="phone-index-banner" alt="Rplidar U1" width="1080" height="670" src="https://bucket-download.slamtec.com/4fb5b24a092391677918bc9e8b31394b249c6616/U1-mobile-EN_webp.webp" />
+                    </a>
+                </div>
+                <div class="item ">
+                    <a href="https://www.slamtec.com/en/phoebus">
+                        <img key="home-splash-Phoebus" lang="en" scheme="pc" class="pc-index-banner" alt="Phoebus" width="2560" height="903" class="pc-index-banner" alt="Phoebus" width="2560" height="903" src="https://bucket-download.slamtec.com/af1aa01284089317a67e6ade9d2bf05532e338bf/PHOEBUS-EN-PC_webp.webp" />
+                        <img key="home-splash-Phoebus" lang="en" scheme="pc" class="ipad-index-banner" alt="Phoebus" width="2560" height="903" class="ipad-index-banner" alt="Phoebus" width="2560" height="903" src="https://bucket-download.slamtec.com/af1aa01284089317a67e6ade9d2bf05532e338bf/PHOEBUS-EN-PC_webp.webp" />
+                        <img key="home-splash-Phoebus" lang="en" scheme="phone" class="phone-index-banner" alt="Phoebus" width="1080" height="670" class="phone-index-banner" alt="Phoebus" width="1080" height="670" src="https://bucket-download.slamtec.com/8052641eafacd1ebc5b5ea29b3b755d9bea15c20/phoebus-EN-mobile_webp.webp" />
+                    </a>
+                </div>
+                <div class="item ">
+                    <a href="https://www.slamtec.com/en/aurora">
+                        <img key="home-splash-aurora" lang="en" scheme="pc" class="pc-index-banner" alt="Aurora" width="2560" height="903" class="pc-index-banner" alt="Aurora" width="2560" height="903" src="https://bucket-download.slamtec.com/bad784a9f53e0f8219ababa9896e33eb5e103ddb/aurora-pc-banner-en_webp.webp" />
+                        <img key="home-splash-aurora" lang="en" scheme="pc" class="ipad-index-banner" alt="Aurora" width="2560" height="903" class="ipad-index-banner" alt="Aurora" width="2560" height="903" src="https://bucket-download.slamtec.com/bad784a9f53e0f8219ababa9896e33eb5e103ddb/aurora-pc-banner-en_webp.webp" />
+                        <img key="home-splash-aurora" lang="en" scheme="phone" class="phone-index-banner" alt="Aurora" width="1080" height="670" class="phone-index-banner" alt="Aurora" width="1080" height="670" src="https://bucket-download.slamtec.com/8039b22d117d129ff0175173c5c1b66f06a50bc2/aurora-banner-en_webp.webp" />
+                    </a>
+                </div>
+                <div class="item ">
+                    <a href="https://www.slamtec.com/en/apollo2">
+                        <img key="home-splash-apollo2.0" lang="en" scheme="pc" class="pc-index-banner" alt="Apollo2.0" width="2560" height="903" class="pc-index-banner" alt="Apollo2.0" width="2560" height="903" src="https://bucket-download.slamtec.com/849fe99294746741e42b39a1466e3aaba23364ce/Apollo-PC-banner01-EN_webp.webp" />
+                        <img key="home-splash-apollo2.0" lang="en" scheme="pc" class="ipad-index-banner" alt="Apollo2.0" width="2560" height="903" class="ipad-index-banner" alt="Apollo2.0" width="2560" height="903" src="https://bucket-download.slamtec.com/849fe99294746741e42b39a1466e3aaba23364ce/Apollo-PC-banner01-EN_webp.webp" />
+                        <img key="home-splash-apollo2.0" lang="en" scheme="phone" class="phone-index-banner" alt="Apollo2.0" width="1080" height="670" class="phone-index-banner" alt="Apollo2.0" width="1080" height="670" src="https://bucket-download.slamtec.com/385fa10a929c7d42ed5f51ba03b7c50b632e3c47/Apollo-mobile-banner-EN_webp.webp" />
+                    </a>
+                </div>
+                <div class="item ">
+                    <a href="https://www.slamtec.com/en/e3">
+                        <img key="home-splash-E3" lang="en" scheme="pc" class="pc-index-banner" alt="LPX-E3" width="2560" height="903" class="pc-index-banner" alt="LPX-E3" width="2560" height="903" src="https://bucket-download.slamtec.com/d7d1321c0beb07518c2c3489c1ba37d22d310ea9/E3-banner-EN-PC_webp.webp" />
+                        <img key="home-splash-E3" lang="en" scheme="pc" class="ipad-index-banner" alt="LPX-E3" width="2560" height="903" class="ipad-index-banner" alt="LPX-E3" width="2560" height="903" src="https://bucket-download.slamtec.com/d7d1321c0beb07518c2c3489c1ba37d22d310ea9/E3-banner-EN-PC_webp.webp" />
+                        <img key="home-splash-E3" lang="en" scheme="phone" class="phone-index-banner" alt="LPX-E3" width="1080" height="670" class="phone-index-banner" alt="LPX-E3" width="1080" height="670" src="https://bucket-download.slamtec.com/5830de2a1798c87d9b5fb423a74d417d3992f8bb/e3-banner-mobile-EN_webp.webp" />
+                    </a>
+                </div>
+                <div class="item ">
+                    <a href="https://www.slamtec.com/en/slamkit">
+                        <img key="home-splash-slamkit" lang="en" scheme="pc" class="pc-index-banner" alt="SLAMKit" width="2560" height="903" class="pc-index-banner" alt="SLAMKit" width="2560" height="903" src="https://bucket-download.slamtec.com/c63cfaac29ef02ec65bf334e5e8a75ff3fc06eda/SLAMKit-pc-banner-EN_webp.webp" />
+                        <img key="home-splash-slamkit" lang="en" scheme="pc" class="ipad-index-banner" alt="SLAMKit" width="2560" height="903" class="ipad-index-banner" alt="SLAMKit" width="2560" height="903" src="https://bucket-download.slamtec.com/c63cfaac29ef02ec65bf334e5e8a75ff3fc06eda/SLAMKit-pc-banner-EN_webp.webp" />
+                        <img key="home-splash-slamkit" lang="en" scheme="phone" class="phone-index-banner" alt="SLAMKit" width="1080" height="670" class="phone-index-banner" alt="SLAMKit" width="1080" height="670" src="https://bucket-download.slamtec.com/0e8bf4b9c2498c621803daf19961c991291e1175/SLAMKit-phone-banner-EN_webp.webp" />
+                    </a>
+                </div>
+                <div class="item ">
+                    <a href="https://www.slamtec.com/en/c1">
+                        <img key="home-splash-rplidar-c1" lang="en" scheme="pc" class="pc-index-banner" alt="RPLIDAR C1" width="2560" height="903" class="pc-index-banner" alt="RPLIDAR C1" width="2560" height="903" src="https://bucket-download.slamtec.com/3de67faf29d07edf731bb7cb4056902b1457d03c/c1-banner-en_webp.webp" />
+                        <img key="home-splash-rplidar-c1" lang="en" scheme="pc" class="ipad-index-banner" alt="RPLIDAR C1" width="2560" height="903" class="ipad-index-banner" alt="RPLIDAR C1" width="2560" height="903" src="https://bucket-download.slamtec.com/3de67faf29d07edf731bb7cb4056902b1457d03c/c1-banner-en_webp.webp" />
+                        <img key="home-splash-rplidar-c1" lang="en" scheme="phone" class="phone-index-banner" alt="RPLIDAR C1" width="1080" height="670" class="phone-index-banner" alt="RPLIDAR C1" width="1080" height="670" src="https://bucket-download.slamtec.com/c4749fb7c31c1f8f1217f6accc98f6f55fb580ef/C1-banner-EN-mobile_webp.webp" />
+                    </a>
+                </div>
+                <div class="item ">
+                    <a href="https://www.slamtec.com/en/s3">
+                        <img key="home-splash-rplidar-s3" lang="en" scheme="pc" class="pc-index-banner" alt="RPLIDAR S3" width="2560" height="903" class="pc-index-banner" alt="RPLIDAR S3" width="2560" height="903" src="https://bucket-download.slamtec.com/af2d3e08f83d3238201564148a394b343f312103/home-splash-S3-en_webp.webp" />
+                        <img key="home-splash-rplidar-s3" lang="en" scheme="pc" class="ipad-index-banner" alt="RPLIDAR S3" width="2560" height="903" class="ipad-index-banner" alt="RPLIDAR S3" width="2560" height="903" src="https://bucket-download.slamtec.com/af2d3e08f83d3238201564148a394b343f312103/home-splash-S3-en_webp.webp" />
+                        <img key="home-splash-rplidar-s3" lang="en" scheme="phone" class="phone-index-banner" alt="RPLIDAR S3" width="1080" height="670" class="phone-index-banner" alt="RPLIDAR S3" width="1080" height="670" src="https://bucket-download.slamtec.com/cbbac554607f00e6d9c89bb8ffd3b7c33e1b9f42/home-splash-S3-mobile-en_webp.webp" />
+                    </a>
+                </div>
+                <div class="item ">
+                    <a href="https://www.slamtec.com/en/athena2">
+                        <img key="home-splash-athena2.0" lang="en" scheme="pc" class="pc-index-banner" alt="Athena2.0" width="2560" height="903" class="pc-index-banner" alt="Athena2.0" width="2560" height="903" src="https://bucket-download.slamtec.com/50eb12a92ab21e87b03d4d6b69eecb2b3ea9591a/home-splash-athena2.0-en-pc_webp.webp" />
+                        <img key="home-splash-athena2.0" lang="en" scheme="pc" class="ipad-index-banner" alt="Athena2.0" width="2560" height="903" class="ipad-index-banner" alt="Athena2.0" width="2560" height="903" src="https://bucket-download.slamtec.com/50eb12a92ab21e87b03d4d6b69eecb2b3ea9591a/home-splash-athena2.0-en-pc_webp.webp" />
+                        <img key="home-splash-athena2.0" lang="en" scheme="phone" class="phone-index-banner" alt="Athena2.0" width="1080" height="670" class="phone-index-banner" alt="Athena2.0" width="1080" height="670" src="https://bucket-download.slamtec.com/0c241fbb20a6086a8763390cd2e3dce5e9e064f0/home-splash-athena2.0-en-phone_webp.webp" />
+                    </a>
+                </div>
+        </div>
+    </div>
+    <div class="phone-number">
+        <img src="/images/phone-number-021.png" alt="17621250496">
+    </div>
+
+
+
+    <!-- header navigation -->
+    
+<div class="header-nav">
+  <div class="container clear">
+
+      <div class="header-logo fl">
+        <a href="/en">
+          <img src="/images/header-logo.png" alt="slamtec logo" width="222" height="69" />
+        </a>
+      </div>
+      <div class="header-nav-ul fr en">
+        <ul class="clear">
+          <li><a class="bg-blue" href="/en">Home</a></li>
+          <li class="nav-a">
+            <a class="" href="/en/products">
+              Products
+            </a>
+            <div class="sub-navs">
+              <div class="sub-navs-left">
+                <ul>
+                  <li class="cur"><a href="/en/lidar">LIDAR</a></li>
+                  <li><a href="/en/robot-platform">Robot Platform</a></li>
+                  <li><a href="/en/3d-localization-mapping-solution">3D Localization &amp; Mapping Solution</a></li>
+                  <li><a href="/en/2d-localization-mapping-solution">2D Localization &amp; Mapping Solution</a></li>
+                  <li><a href="/en/robostudio">Development Software</a></li>
+                </ul>
+              </div>
+              <div class="sub-navs-right">
+                <div class="tabs active">
+                  <ul>
+                    <li>
+                      <a class="sub-level2" href="/en/lidar/industrial-lidar">LPX Industrial Lidar</a>
+                      <div class="sub-level3">
+                        <a href="/en/e3">LPX-E3</a>
+                        <a href="/en/t1">LPX-T1</a>
+                      </div>
+                    </li>
+                    <li><a class="sub-level2" href="/en/lidar/tof-lidar">TOF Lidar</a>
+                      <div class="sub-level3">
+                        <a href="/en/c1">RPLIDAR C1</a>
+                        <a href="/en/s3">RPLIDAR S3</a>
+                        <a href="/en/s2">RPLIDAR S2</a>
+                      </div>
+                    </li>
+                    <li><a class="sub-level2" href="/en/lidar/triangulation-lidar">Triangulation Lidar</a>
+                      <div class="sub-level3">
+                        <a href="/en/lidar/a3">RPLIDAR A3</a>
+                        <a href="/en/lidar/a2">RPLIDAR A2</a>
+                        <a href="/en/lidar/a1">RPLIDAR A1</a>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+                <div class="tabs">
+                  <ul>
+                    <li><a class="sub-level2" href="/en/robot-platform/embodied-intelligence">Embodied Intelligence Robot Platform</a>
+                      <div class="sub-level3">
+                        <a href="/en/poseidon">Poseidon</a>
+                        <a href="/en/48v-hermes">48V Hermes</a>
+                      </div>
+                    </li>
+                    <li><a class="sub-level2" href="/en/robot-platform/industrial">Industrial Robot Platform</a>
+                      <div class="sub-level3">
+                        <a href="/en/phoebus">Phoebus</a>
+                      </div>
+                    </li>
+                    <li><a class="sub-level2" href="/en/robot-platform/commercial">Commercial Service Robot Platform</a>
+                      <div class="sub-level3">
+                        <a href="/en/apollo2">Apollo2.0</a>
+                        <a href="/en/athena2">Athena2.0</a>
+                        <a href="/en/hermes">Hermes</a>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+                <div class="tabs">
+                  <ul>
+                    <li>
+                      <div class="sub-level3 sub-level3-only">
+                        <a href="/en/aurora-s-lite">Aurora S Lite</a>
+                        <a href="/en/aurora-s">Aurora S</a>
+                        <a href="/en/aurora">Aurora</a>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+                <div class="tabs">
+                  <ul>
+                    <li>
+                      <div class="sub-level3 sub-level3-only">
+                        <a href="/en/lidar/mapper">Mapper</a>
+                        <a href="/en/slamkit">SLAMKit</a>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+                <div class="tabs">
+                  <ul>
+                    <li>
+                      <div class="sub-level3 sub-level3-only">
+                        <a href="/en/robostudio">Robo Studio</a>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </li>
+          <!--  -->
+        <li><a class="" href="/en/home/cases">Cases</a></li>
+        <li><a class="" href="/en/news">News</a></li>
+          <li><a class="" href="/en/home/buy">Buy</a></li>
+        <li><a class="" href="/en/support">Support</a></li>
+        <li><a class="" href="/en/home/about">About Us</a></li>
+        <!-- <li><a asp-controller="home" asp-action="partner" class="">Partner</a></li> -->
+        <li><a class="" href="/en/contactus">Contact Us</a></li>
+        <li class="language">
+          <a href="javascript:;">
+            Eng
+            <img src="/images/triangle.png" width="12" height="6" alt="Eng" />
+          </a>
+          <div class="lang-change">
+              <span><a href="javascript:;" class="menu-lang-cn" style="display: inline-block;">中文</a></span>
+              <span><a href="javascript:;" class="menu-lang-ko" style="display: inline-block;">한국어</a></span>
+          </div>
+        </li>
+
+      </ul>
+    </div>
+    <div class="icon-nav fr" id="icon">
+      <button type="button" class="btn btn-default" aria-label="Justify">
+        <span aria-hidden="true">
+          <img src="/images/phone-nav-icon.png" height="15" width="26" alt="Expand navigation bar button" />
+        </span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- 手机端导航 -->
+<div class="post-nav" id="phone-nav">
+  <div class="close" id="close">
+    <button type="button" class="btn btn-default close-btn" aria-label="Justify">
+      <span class="glyphicon glyphicon-remove" aria-hidden="true">
+      </span>
+    </button>
+  </div>
+  <div class="phone-nav-content">
+    <a class="bg-blue" href="/en">Home</a>
+    <div class="phone-pro ">
+      <a href="/en/products">Products</a>
+      <img src="/images/triangle.png" width="12" height="6" alt="Products" />
+    </div>
+    <div class="phone-pro-list clear ">
+      <ul>
+        <li>
+          <a class="" href="/en/lidar">LIDAR</a>
+          <ul>
+            <li>
+              <a class="" href="/en/lidar/industrial-lidar">LPX Industrial Lidar</a>
+              <div>
+                <a class="" href="/en/e3">LPX-E3</a>
+                <a class="" href="/en/t1">LPX-T1</a>
+              </div>
+            </li>
+            <li>
+              <a class="" href="/en/lidar/tof-lidar">TOF Lidar</a>
+              <div>
+                <a class="" href="/en/c1">RPLIDAR C1</a>
+                <a class="" href="/en/s3">RPLIDAR S3</a>
+                <a class="" href="/en/s2">RPLIDAR S2</a>
+              </div>
+            </li>
+            <li>
+              <a class="" href="/en/lidar/triangulation-lidar">Triangulation Lidar</a>
+              <div>
+                <a class="" href="/en/lidar/a3">RPLIDAR A3</a>
+                <a class="" href="/en/lidar/a2">RPLIDAR A2</a>
+                <a class="" href="/en/lidar/a1">RPLIDAR A1</a>
+              </div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <a class="" href="/en/robot-platform">Robot Platform</a>
+          <ul>
+            <li><a class="" href="/en/robot-platform/embodied-intelligence">Embodied Intelligence Robot Platform</a>
+              <div>
+                <a class="" href="/en/poseidon">Poseidon</a>
+                <a class="" href="/en/48v-hermes">48V Hermes</a>
+              </div>
+            </li>
+            <li><a class="" href="/en/robot-platform/industrial">Industrial Robot Platform</a>
+              <div>
+                <a class="" href="/en/phoebus">Phoebus</a>
+              </div>
+            </li>
+            <li>
+              <a class="" href="/en/robot-platform/commercial">Commercial Service Robot Platform</a>
+              <div>
+                <a class="" href="/en/apollo2">Apollo2.0</a>
+                <a class="" href="/en/athena2">Athena2.0</a>
+                <a class="" href="/en/hermes">Hermes</a>
+              </div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <a class="" href="/en/3d-localization-mapping-solution">3D Localization &amp; Mapping Solution</a>
+          <ul>
+            <li>
+              <a class="" href="/en/aurora-s-lite">Aurora S Lite</a>
+            </li>
+            <li>
+              <a class="" href="/en/aurora-s">Aurora
+                S</a>
+            </li>
+            <li>
+              <a class="" href="/en/aurora">Aurora</a>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <a class="" href="/en/2d-localization-mapping-solution">2D Localization &amp; Mapping Solution</a>
+          <ul>
+            <li>
+              <a class="" href="/en/lidar/mapper">Mapper</a>
+            </li>
+            <li>
+              <a class="" href="/en/slamkit">SLAMKit</a>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <a class="" href="/en/robostudio">Development Software</a>
+        </li>
+      </ul>
+    </div>
+    <a class="" href="/en/home/cases">Cases</a>
+    <a class="" href="/en/news">News</a>
+      <a class="" href="/en/home/buy">Buy</a>
+    <a class="" href="/en/support">Support</a>
+    <a class="" href="/en/home/about">About Us</a>
+    <!-- <a asp-controller="home" asp-action="partner" class="">Partner</a> -->
+    <a class="" href="/en/contactus">Contact Us</a>
+  </div>
+  <div>
+      <ul class="languagebox">
+        <li><a href="javascript:;" class="menu-lang-cn">中文</a></li>
+        <li><span>Eng</span></li>
+        <li><a href="javascript:;" class="menu-lang-ko">한국어</a></li>
+      </ul>
+  </div>
+</div>
+
+
+</div>
+
+<!-- header end -->
+<!-- phone navigation -->
+<div class="phone-header-bottom-box">
+    <div class="container">
+        <div class="phone-header-icon-box clear">
+            <div class="phone-header-icon1 fl">
+                <a href="/en/products">
+                    <div class="icon-pic">
+                        <i class="slamtecfont icon-chanpin"></i>
+                        <!-- <img src="https://image.slamtec.com/images/index-phone-icon1.png" height="39" width="44" /> -->
+                    </div>
+                    <div class="icon-txt">
+                        Products
+                    </div>
+                </a>
+            </div>
+            <div class="phone-header-icon1 fl">
+                <a href="/en/home/about">
+                    <div class="icon-pic">
+                        <i class="slamtecfont icon-women1"></i>
+                        <!-- <img src="https://image.slamtec.com/images/index-phone-icon2.png" height="45" width="65" /> -->
+                    </div>
+                    <div class="icon-txt">
+                        About Us
+                    </div>
+                </a>
+            </div>
+            <div class="phone-header-icon1 fl">
+                <a href="/en/contactus">
+                    <div class="icon-pic">
+                        <i class="slamtecfont icon-unie636"></i>
+                        <!-- <img src="https://image.slamtec.com/images/index-phone-icon3.png" height="47" width="55" /> -->
+                    </div>
+                    <div class="icon-txt">
+                        Contact Us
+                    </div>
+                </a>
+            </div>
+            <div class="phone-header-icon1 fl">
+                <a href="/en/home/buy">
+                    <div class="icon-pic">
+                        <i class="slamtecfont icon-iconfontgoumaihongbao"></i>
+                        <!-- <img src="https://image.slamtec.com/images/index-phone-icon4.png" height="48" width="49" /> -->
+                    </div>
+                    <div class="icon-txt">
+                        Buy
+                    </div>
+                </a>
+            </div>
+            <div class="phone-header-icon1 fl">
+                <a href="/en/support">
+                    <div class="icon-pic">
+                        <i class="slamtecfont icon-xiazai"></i>
+                        <!-- <img src="https://image.slamtec.com/images/index-phone-icon5.png" height="51" width="52" /> -->
+                    </div>
+                    <div class="icon-txt">
+                        Support
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- main sections -->
+<div class="center">
+    <div class="container">
+        <div class="row main-center-section" id="pic">
+                <div class="main-section1 col-lg-4 col-md-6 col-sm-6 col-xs-12">
+                    <div class="main-section1-con">
+                        <h3 class="main-section-title1">Aurora S: Fully Integrated AI Spatial Perception System</h3>
+                        <p class="main-section-title2">Deeply integrating vision, inertial navigation, and SLAMTEC’s self-developed AI-VSLAM technology</p>
+                        <div class="center-pic">
+                            <a href="https://www.slamtec.com/en/aurora-s">
+                                <img key="home-main-auroras" lang="en" scheme="pc" alt="Aurora S: Fully Integrated AI Spatial Perception System" width="400" height="300" alt="Aurora S: Fully Integrated AI Spatial Perception System" width="400" height="300" src="https://bucket-download.slamtec.com/03c503f5e4a9165d1e9b4faa4745a03d883e939f/home-main-auroras-new_webp.webp" />
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="main-section1 col-lg-4 col-md-6 col-sm-6 col-xs-12">
+                    <div class="main-section1-con">
+                        <h3 class="main-section-title1">RPLIDAR S3 SL-Dtof lidar sensor</h3>
+                        <p class="main-section-title2">40m ,32KHz, 0.1125°, Indoor and Outdoor</p>
+                        <div class="center-pic">
+                            <a href="https://www.slamtec.com/en/s3">
+                                <img key="home-main-s3" lang="en" scheme="pc" alt="RPLIDAR S3 SL-Dtof lidar sensor" width="400" height="300" alt="RPLIDAR S3 SL-Dtof lidar sensor" width="400" height="300" src="https://bucket-download.slamtec.com/813f467348177527ee64644a5e927ed1fbf57ed9/home-main-s3.png" />
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="main-section1 col-lg-4 col-md-6 col-sm-6 col-xs-12">
+                    <div class="main-section1-con">
+                        <h3 class="main-section-title1">RPLIDAR A2 360° LiDAR</h3>
+                        <p class="main-section-title2">16m/12m measuring radius, 4cm ultra-thin design, ideal for robot mapping and navigation</p>
+                        <div class="center-pic">
+                            <a href="https://www.slamtec.com/en/lidar/a2">
+                                <img key="home-main-a2" lang="en" scheme="pc" alt="RPLIDAR A2 360&#xB0; LiDAR" width="400" height="300" alt="RPLIDAR A2 360&#xB0; LiDAR" width="400" height="300" src="https://bucket-download.slamtec.com/5fd99b4347ed107a030629eea6d04df789879264/home-main-a2-new_webp.webp" />
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="main-section1 col-lg-4 col-md-6 col-sm-6 col-xs-12">
+                    <div class="main-section1-con">
+                        <h3 class="main-section-title1">Poseidon Omnidirectional Mobile Robot Platform</h3>
+                        <p class="main-section-title2">Four-wheel independent steering, omnidirectional mobility, optimized for Embodied Intelligence and humanoid robots</p>
+                        <div class="center-pic">
+                            <a href="https://www.slamtec.com/en/poseidon">
+                                <img key="home-main-poseidon" lang="en" scheme="pc" alt="Poseidon Omnidirectional Mobile Robot Platform" width="400" height="300" alt="Poseidon Omnidirectional Mobile Robot Platform" width="400" height="300" src="https://bucket-download.slamtec.com/7b817813c7ef1d5609543a1d9121cdc634892093/poseidon80percent.png" />
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="main-section1 col-lg-4 col-md-6 col-sm-6 col-xs-12">
+                    <div class="main-section1-con">
+                        <h3 class="main-section-title1">48V Hermes Platform for Embodied Intelligent Robots</h3>
+                        <p class="main-section-title2">Equipped with a 48V 30AH high-capacity battery, dual LiDAR setup, depth-vision SLAM</p>
+                        <div class="center-pic">
+                            <a href="https://www.slamtec.com/en/48v-hermes">
+                                <img key="home-main-48vhermes" lang="en" scheme="pc" alt="48V Hermes Platform for Embodied Intelligent Robots" width="400" height="300" alt="48V Hermes Platform for Embodied Intelligent Robots" width="400" height="300" src="https://bucket-download.slamtec.com/04f064f0ae91d437ff588c1ee342165e54430028/home-main-48vhermes_webp.webp" />
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="main-section1 col-lg-4 col-md-6 col-sm-6 col-xs-12">
+                    <div class="main-section1-con">
+                        <h3 class="main-section-title1">Phoebus P350 Industrial Robot Platform</h3>
+                        <p class="main-section-title2">300KG load capacity, 60CM superior passability, laser-vision fusion navigation</p>
+                        <div class="center-pic">
+                            <a href="https://www.slamtec.com/en/phoebus">
+                                <img key="home-main-phoebus" lang="en" scheme="pc" alt="Phoebus P350 Industrial Robot Platform" width="400" height="300" alt="Phoebus P350 Industrial Robot Platform" width="400" height="300" src="https://bucket-download.slamtec.com/a3ef89025449a395d8f3b960918ae801d2da2004/home-main-phoebus_webp.webp" />
+                            </a>
+                        </div>
+                    </div>
+                </div>
+        </div>
+    </div>
+</div>
+<div class="home-link">
+    <div class="home-link-tit">
+        <h1>Partner</h1>
+    </div>
+    <ul class="home-link-body">
+        <li><img src="https://image.slamtec.com/images/linkimg-1.webp" width="1400" height="251"
+                alt="Partner"></li>
+    </ul>
+</div>
+
+
+
+<!-- end of middle section -->
+<!-- prettier-ignore -->
+
+    <div class="footer">
+        <div class="footer-top">
+            <div class="container clear">
+                <div class="footer-list clear fl">
+                    <div class="footer-list-container clear">
+                        <div class="footer-list1 fl">
+                            <h5>Buy</h5>
+                              <p><a href="https://slamtec.en.alibaba.com/?spm=a2700.shop_cp.88.4" rel="nofollow" target="_blank">official Alibaba</a></p>
+                                     <p><a href="/en/home/buy">Contact Sales</a></p>
+                        </div>
+                        <div class="footer-list2 fl">
+                            <h5>About Us</h5>
+                            <p><a href="/en/home/about">About Us</a></p>
+                            <p><a href="/en/support">Support</a></p>
+                            <p><a href="/en/contactus">Contact Us</a></p>
+                              <p><a href="/en/home/PrivacyPolicy">Privacy Policy</a></p>
+                        </div>
+                        <div class="footer-list2 footer-contactus fl">
+                            <h5>Contact Us</h5>
+                            <p>Tel：021-68620565</p>
+                            <p>Sales：<a href="mailto:sales@slamtec.com">sales@slamtec.com</a></p>
+                            <p>
+                              <dl>
+                                <dt>Shanghai：</dt>
+                                <dd>
+                                  <p>Room 601, 6th Floor, Kailong Technology Building, Building 3, No. 6, Lane 3158, Longdong Avenue, Pudong New District, Shanghai</p>
+                                  <p>5F, Building K, Poly Green Square, 188 Liaoyang Rd., Shanghai</p>
+                                </dd>
+                              </dl>
+                            </p>
+                        </div>
+                        <div class="footer-list3 fl">
+                            <h5>Focus Us</h5>
+                           <ol class="foot-pc-link">
+                                <li><a href="https://www.linkedin.com/company/slamtec" rel="nofollow" target="_blank">
+                                  <img src="/images/icon-foot-linkedin.png" width="30" height="30" alt="LinkedIn icon" /></a></li>
+                                <li><a href="https://www.youtube.com/channel/UCyCiBAWv464Timymp4odPhw" rel="nofollow" target="_blank"><img src="/images/icon-foot-youtube.png" width="30" height="30" alt="YouTube icon" /></a></li>
+                                <li><a href="https://www.facebook.com/profile.php?id=61577993858452" rel="nofollow" target="_blank"><img src="/images/icon-foot-facebook.png" width="30" height="30" alt="Facebook icon" /></a></li>
+                                <li><a href="https://x.com/Slamtec_China" rel="nofollow" target="_blank"><img src="/images/icon-foot-twitter.png" width="30" height="30" alt="Twitter icon" /></a></li>
+                           </ol>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-lianxifangshi clear fr">
+                  <div class="erweima">
+                      <img src="https://image.slamtec.com/images/erweima.png" width="120" height="120" alt="Official Account QR code"/>
+                      <p>Slamtec Official WeChat</p>
+                  </div>
+                  <div class="footer-phone clear fl">
+                      <p><i class="slamtecfont icon-dianhua2"></i>Hotline (Mon-Fri, 9am - 6pm, Beijing Time)</p>
+                      <p class="phone-number1">Pre-sale consultation：</p>
+                      <p class="phone-number1"><span>(+86) 021-68620565</span></p>
+                      <p class="phone-number1">BD：<span>(+86) 021-68581569</span></p>
+                  </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copy">
+            <p>Copyright  2016-2026 Shanghai Slamtec Co., Ltd. <a href="https://beian.miit.gov.cn/">沪ICP备14023268号-1</a></p>
+        </div>
+    </div>
+
+<!-- prettier-ignore -->
+
+<div class="phone-footer">
+  <div class="phone-footer-top">
+    <div class="container clear">
+      <div class="phone-ewm fl">
+        <ul class="footer-focus en">
+          <li>
+            <a
+              href="https://www.linkedin.com/company/slamtec"
+              rel="nofollow"
+              target="_blank">
+              <img src="/images/in.png" width="52" height="52" alt="LinkedIn icon" />
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.youtube.com/channel/UCyCiBAWv464Timymp4odPhw"
+              rel="nofollow"
+              target="_blank">
+              <img src="/images/youtube.png" width="52" height="52" alt="YouTube icon" />
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.facebook.com/profile.php?id=61577993858452"
+              rel="nofollow"
+              target="_blank">
+              <img src="/images/facebook.png" width="52" height="52" alt="Facebook icon" />
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://x.com/Slamtec_China"
+              rel="nofollow"
+              target="_blank">
+              <img src="/images/twitter.png" width="52" height="52" alt="Twitter icon" />
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="phone-footer-r fr">
+        <div class="footer-phone">
+          <p>
+            <i class="slamtecfont icon-dianhua2"></i>
+            Hotline (Mon-Fri, 9am - 6pm, Beijing Time)
+          </p>
+          <div class="mobile-foot-phone">
+            <p>Pre-sale consultation:</p>
+            <p>
+              <span>(+86)</span>
+              021-68620565
+            </p>
+          </div>
+          <div class="mobile-foot-phone">
+            <p>BD:</p>
+            <p>
+              <span>(+86)</span>
+              021-68581569
+            </p>
+          </div>
+          <p class="footer-mail">
+            Sales：
+            <a href="mailto:sales@slamtec.com">sales@slamtec.com</a>
+          </p>
+          <p class="footer-policy">
+            <a href="/en/home/PrivacyPolicy">
+              Privacy Policy
+            </a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="phone-footer-bottom">
+    Copyright 2016-2026 Shanghai Slamtec Co., Ltd.
+    <a href="https://beian.miit.gov.cn/">沪ICP备14023268号-1</a>
+  </div>
+</div>
+
+
+
+    <!-- back to top -->
+    <div class="to-top">
+      <span>top</span>
+      <img src="https://image.slamtec.com/images/phone-top-jiantou.png" height="21" width="35" />
+    </div>
+      <div class="to-contact">
+        <div><a href="mailto:sales@slamtec.com"><img src="/images/icon-contactus.png" height="80" width="80" alt="Contact us button" /></a></div>
+        <div><a href="mailto:support@slamtec.com"><img src="/images/icon-support.png" height="80" width="80" alt="Support email button" /></a></div>
+        <div><a href="https://wa.me/+8617621250496" target="_blank"><img src="/images/icon-whatsapp.png" height="80" width="80" alt="WhatsApp button" /></a></div>
+      </div>
+
+    
+    
+        <script type="text/javascript" src="/lib/jquery/dist/jquery.min.js"></script>
+        <script src="/lib/bootstrap/dist/js/bootstrap.js"></script>
+        <script src="/js/site.js?v=v_RUSJDPiW13MlR3n0cYulhHXJALAjcZALvJy9sY3WY"></script>
+
+        <script src="/lib/silan/main.js?time=1586250979782"></script>
+    
+<!-- Google Tag Manager (noscript) -->
+<noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WRPQCQL2"
+            height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+<!-- End Google Tag Manager (noscript) -->
+  
+    
+    <script type="text/javascript">
+
+    </script>
+
+    
+</body>
+</html>
