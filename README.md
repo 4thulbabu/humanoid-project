@@ -164,6 +164,7 @@ RPLIDAR A1M8 ----USB----> Raspberry Pi 4B <----USB---- CrowPanel 7" (UI)
 - RPLIDAR A1M8 and CrowPanel 7" connect to the Pi via USB (no ESP32 GPIO used).
 
 
+
 ## Component Pinout Images
 
 ## ESP32 DevKit V1 (30-pin)
@@ -179,7 +180,7 @@ RPLIDAR A1M8 ----USB----> Raspberry Pi 4B <----USB---- CrowPanel 7" (UI)
 ![BTS7960 Pinout](images/bts7960-pinout.jpg)
 
 ## MR24HPC1 mmWave Sensor
-![MR24HPC1 Pinout](https://files.seeedstudio.com/wiki/mmWave-radar/MR24HPC1_overview.png)
+![MR24HPC1 Pinout](images/mr24hpc1-pinout.png)
 
 ## RPLIDAR A1M8
 ![RPLIDAR A1M8](images/rplidar-a1m8.png)
@@ -191,17 +192,18 @@ RPLIDAR A1M8 ----USB----> Raspberry Pi 4B <----USB---- CrowPanel 7" (UI)
 ![Servo Pinout](images/servo-pinout.png)
 
 ## DC Motor Encoder
-![Encoder Pinout](https://lastminuteengineers.com/wp-content/uploads/arduino/Pinout-Rotary-Encoder-Module.png)
+![Encoder Pinout](https://howtomechatronics.com/wp-content/uploads/2016/07/Rotary-Encoder-Pinout.png)
 
 ## Buzzer Module
-![Buzzer Pinout](https://lastminuteengineers.com/wp-content/uploads/iot/Active-Passive-Buzzer-Module-Pinout.png)
+![Buzzer Pinout](images/buzzer-pinout.jpg)
 
 ## Image Sources
-- ESP32 / MPU6050 / Servo / Encoder / Buzzer: Random Nerd Tutorials / Last Minute Engineers
+- ESP32 / MPU6050 / Servo / Buzzer reference: Random Nerd Tutorials / Last Minute Engineers / Components101
 - Raspberry Pi 4B GPIO: pinout.xyz
 - BTS7960: Protosupplies / Handsontec reference
 - MR24HPC1: Seeed Studio Wiki
 - RPLIDAR A1M8: Slamtec
 - CrowPanel 7": Elecrow Wiki
+- Encoder: HowToMechatronics
 
 Pinout images belong to their respective owners.
