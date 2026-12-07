@@ -163,50 +163,45 @@ RPLIDAR A1M8 ----USB----> Raspberry Pi 4B <----USB---- CrowPanel 7" (UI)
 - Avoid ESP32 boot/flash-sensitive pins in final wiring decisions; confirm against your exact dev board pinout.
 - RPLIDAR A1M8 and CrowPanel 7" connect to the Pi via USB (no ESP32 GPIO used).
 
+
 ## Component Pinout Images
 
-### ESP32 DevKit V1 (30-pin)
+## ESP32 DevKit V1 (30-pin)
 ![ESP32 DevKit V1 Pinout](images/esp32-devkit-v1-pinout.png)
-Source: [Random Nerd Tutorials](https://randomnerdtutorials.com/esp32-pinout-reference-gpios/)
 
-### Raspberry Pi 4B GPIO
+## Raspberry Pi 4B
 ![Raspberry Pi 4B GPIO Pinout](images/raspberry-pi-4b-gpio-pinout.png)
-Source: [pinout.xyz](https://pinout.xyz)
 
-### MPU6050
+## MPU6050
 ![MPU6050 Pinout](images/mpu6050-pinout.png)
-Source: [Last Minute Engineers](https://lastminuteengineers.com/mpu6050-accel-gyro-arduino-tutorial/)
 
-### BTS7960 Motor Driver (43A)
-![BTS7960 Pinout](https://www.handsontec.com/dataspecs/module/BTS7960-Motor-Driver.jpg)
-Source: [Handsontec](https://www.handsontec.com/dataspecs/module/BTS7960%20Motor%20Driver.pdf) (see also local `images/bts7960.pdf`)
+## BTS7960 Motor Driver
+![BTS7960 Pinout](images/bts7960-pinout.jpg)
 
-### MR24HPC1 mmWave (Seeed)
+## MR24HPC1 mmWave Sensor
 ![MR24HPC1 Pinout](https://files.seeedstudio.com/wiki/mmWave-radar/MR24HPC1_overview.png)
-Pin reference: VCC, GND, TX, RX (UART).  
-Source: [Seeed Studio Wiki](https://wiki.seeedstudio.com/Radar_MR24HPC1/)
 
-### RPLIDAR A1M8
+## RPLIDAR A1M8
 ![RPLIDAR A1M8](images/rplidar-a1m8.png)
-Source: [Slamtec](https://www.slamtec.ai/product/slamtec-rplidar-a1/)
 
-### CrowPanel 7" (Elecrow ESP32 Display)
+## CrowPanel 7 inch Display
 ![CrowPanel 7 Pinout](images/crowpanel7-pinout.png)
-Source: [Elecrow Wiki](https://www.elecrow.com/wiki/esp32-display-702727-intelligent-touch-screen-wi-fi26ble-800480-hmi-display.html)
 
-### Servo Motor (PWM)
+## Servo Motor
 ![Servo Pinout](images/servo-pinout.png)
-Source: [Last Minute Engineers](https://lastminuteengineers.com/servo-motor-arduino-tutorial/)
 
-### DC Motor Encoder
-![Encoder Pinout](https://lastminuteengineers.com/wp-content/uploads/arduino/Rotary-Encoder-Module-Pinout.png)
-Typical pins: VCC, GND, Channel A, Channel B (confirm your encoder module).  
-Source: [Last Minute Engineers](https://lastminuteengineers.com/rotary-encoder-arduino-tutorial/)
+## DC Motor Encoder
+![Encoder Pinout](https://lastminuteengineers.com/wp-content/uploads/arduino/Pinout-Rotary-Encoder-Module.png)
 
-### Buzzer Module
-![Buzzer Pinout](https://components101.com/sites/default/files/component_pin/Buzzer-Module-Pinout.jpg)
-Typical pins: VCC, GND, Signal.  
-Source: [Components101](https://components101.com/misc/buzzer-pinout-working-datasheet)
+## Buzzer Module
+![Buzzer Pinout](https://lastminuteengineers.com/wp-content/uploads/iot/Active-Passive-Buzzer-Module-Pinout.png)
 
-## Sources / Attribution
-Pinout images belong to their respective owners/sources listed above and are included here for reference.
+## Image Sources
+- ESP32 / MPU6050 / Servo / Encoder / Buzzer: Random Nerd Tutorials / Last Minute Engineers
+- Raspberry Pi 4B GPIO: pinout.xyz
+- BTS7960: Protosupplies / Handsontec reference
+- MR24HPC1: Seeed Studio Wiki
+- RPLIDAR A1M8: Slamtec
+- CrowPanel 7": Elecrow Wiki
+
+Pinout images belong to their respective owners.
