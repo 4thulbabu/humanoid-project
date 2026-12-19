@@ -11,7 +11,7 @@ Wheeled humanoid/companion robot project (ESP32 + Raspberry Pi 4B).
 - **mmWave:** Seeed MR24HPC1 (connected to ESP32 UART)
 - **IMU:** MPU6050 (connected to ESP32 I2C)
 - **Motors:** 2x DC motors with encoders, driven by 2x BTS7960 motor drivers
-- **Servos:** 5x servos (direct PWM from ESP32)
+- **Servos:** 9x servos (direct PWM from ESP32)
 - **Buzzer:** 1x buzzer
 
 ## Architecture
@@ -25,7 +25,7 @@ RPLIDAR A1M8 ----USB----> Raspberry Pi 4B <----USB---- CrowPanel 7" (UI)
                                 |
         +-----------+-----------+-----------+-----------+
         |           |           |           |           |
-     MR24HPC1    MPU6050    2x BTS7960   5 Servos    Buzzer
+     MR24HPC1    MPU6050    2x BTS7960   9 Servos    Buzzer
      (UART)      (I2C)      (PWM/DIR)    (PWM)       (GPIO)
                                |
                         2x DC Motors + Encoders
@@ -35,15 +35,19 @@ RPLIDAR A1M8 ----USB----> Raspberry Pi 4B <----USB---- CrowPanel 7" (UI)
 
 | ESP32 Pin | Connected To | Component Pin | Type |
 |---|---|---|---|
-| GPIO4  | Servo 5 | Signal | PWM out |
-| GPIO13 | Servo 4 | Signal | PWM out |
+| GPIO2  | Servo 6 (R Elbow) | Signal | PWM out |
+| GPIO4  | Servo 1 (Head) | Signal | PWM out |
+| GPIO5  | Servo 7 (R Wrist) | Signal | PWM out |
+| GPIO13 | Servo 8 (R Finger 1) | Signal | PWM out |
+| GPIO14 | Servo 9 (R Finger 2) | Signal | PWM out |
+| GPIO15 | Servo 4 (L Finger 1) | Signal | PWM out |
 | GPIO16 | MR24HPC1 mmWave | TX | UART RX2 (in) |
 | GPIO17 | MR24HPC1 mmWave | RX | UART TX2 (out) |
-| GPIO18 | Servo 1 | Signal | PWM out |
-| GPIO19 | Servo 2 | Signal | PWM out |
+| GPIO18 | Servo 2 (L Elbow) | Signal | PWM out |
+| GPIO19 | Servo 3 (L Wrist) | Signal | PWM out |
 | GPIO21 | MPU6050 | SDA | I2C data |
 | GPIO22 | MPU6050 | SCL | I2C clock |
-| GPIO23 | Servo 3 | Signal | PWM out |
+| GPIO23 | Servo 5 (L Finger 2) | Signal | PWM out |
 | GPIO25 | BTS7960 #1 (Motor A) | RPWM | PWM out |
 | GPIO26 | BTS7960 #1 (Motor A) | LPWM | PWM out |
 | GPIO27 | BTS7960 #2 (Motor B) | RPWM | PWM out |
@@ -132,14 +136,18 @@ RPLIDAR A1M8 ----USB----> Raspberry Pi 4B <----USB---- CrowPanel 7" (UI)
 
 > If encoder output is 5V, use a level shifter/divider before ESP32 GPIO.
 
-### 6) Servos (5x) -> ESP32 / Servo Power
-| Servo | Signal -> ESP32 | V+ | GND |
-|---|---|---|---|
-| Servo 1 | GPIO18 | 5-6V servo supply | Common GND |
-| Servo 2 | GPIO19 | 5-6V servo supply | Common GND |
-| Servo 3 | GPIO23 | 5-6V servo supply | Common GND |
-| Servo 4 | GPIO13 | 5-6V servo supply | Common GND |
-| Servo 5 | GPIO4  | 5-6V servo supply | Common GND |
+### 6) Servos (9x) -> ESP32 / Servo Power
+| Servo | Role | Signal -> ESP32 | V+ | GND |
+|---|---|---|---|---|
+| Servo 1 | Head | GPIO4  | 5-6V servo supply | Common GND |
+| Servo 2 | Left Elbow | GPIO18 | 5-6V servo supply | Common GND |
+| Servo 3 | Left Wrist | GPIO19 | 5-6V servo supply | Common GND |
+| Servo 4 | Left Finger 1 | GPIO15 | 5-6V servo supply | Common GND |
+| Servo 5 | Left Finger 2 | GPIO23 | 5-6V servo supply | Common GND |
+| Servo 6 | Right Elbow | GPIO2  | 5-6V servo supply | Common GND |
+| Servo 7 | Right Wrist | GPIO5  | 5-6V servo supply | Common GND |
+| Servo 8 | Right Finger 1 | GPIO13 | 5-6V servo supply | Common GND |
+| Servo 9 | Right Finger 2 | GPIO14 | 5-6V servo supply | Common GND |
 
 ### 7) Buzzer -> ESP32
 | Buzzer | ESP32 / Power |
